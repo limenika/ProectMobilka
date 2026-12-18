@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KaraokeApp</string>
+    <string name="search_hint">Поиск песни или исполнителя</string>
+    <string name="all_songs">Все песни</string>
+    <string name="pop">Поп</string>
+    <string name="rock">Рок</string>
+    <string name="jazz">Джаз</string>
+    <string name="classical">Классика</string>
+    <string name="favorites">Избранное</string>
+    <string name="about_author">Об авторе</string>
+    <string name="play">Воспроизвести</string>
+    <string name="pause">Пауза</string>
+    <string name="add_to_favorites">В избранное</string>
+    <string name="no_favorites">Список избранного пуст</string>
+    <string name="author_title">Индивидуальный проект на тему «Приложение Караоке» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовила студентка Карнаухова Ника группы 405-ИС-23. Руководитель проекта Кусков Федор Витальевич</string>
+    <string name="back_button">Назад</string>
+    <string name="student_info">Карнаухова Н., группа 405-ИС-23</string>
+    <string name="author_photo">Фото автора</string>
+    <string name="lyrics_scroll">Текст песни</string>
+    <string name="album_art">Обложка песни</string>
+</resources>
